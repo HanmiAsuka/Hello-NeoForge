@@ -1,0 +1,13 @@
+{
+  "itemGroup.hanmiexamplemod": "Example Mod Tab",
+  "block.hanmiexamplemod.example_block": "Example Block",
+  "item.hanmiexamplemod.example_item": "Example Item",
+
+  "hanmiexamplemod.configuration.title": "Hanmi Example Mod Configs",
+  "hanmiexamplemod.configuration.section.hanmiexamplemod.common.toml": "Hanmi Example Mod Configs",
+  "hanmiexamplemod.configuration.section.hanmiexamplemod.common.toml.title": "Hanmi Example Mod Configs",
+  "hanmiexamplemod.configuration.items": "Item List",
+  "hanmiexamplemod.configuration.logDirtBlock": "Log Dirt Block",
+  "hanmiexamplemod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "hanmiexamplemod.configuration.magicNumber": "Magic Number"
+}
